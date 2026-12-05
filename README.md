@@ -141,6 +141,18 @@ mvn --batch-mode verify
 
 The test profile uses H2. The GitHub Actions workflow runs Maven verification on pushes and pull requests.
 
+## Database reliability verification plan
+
+Run these checks in a disposable environment using synthetic incidents only.
+
+- Apply Flyway migrations to an empty PostgreSQL database, then restart the application and verify migrations are not reapplied.
+- Create and assign an incident, restart the application, and verify its state and activity history persist.
+- Interrupt database connectivity and inspect application health and API errors; restore connectivity and verify a new incident can be persisted.
+- Restore a database backup into a separate instance and compare incident counts, ownership, SLA deadlines and activity history.
+- Before claiming high availability, test database failover and concurrent application replicas, including duplicate SLA-monitor execution and recovery time.
+
+Record commands, observed results and environment versions. These are proposed acceptance checks; high availability and disaster recovery remain unvalidated.
+
 ## Documentation
 
 - [Architecture](docs/architecture.md)
