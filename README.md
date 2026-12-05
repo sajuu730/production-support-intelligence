@@ -153,6 +153,10 @@ Run these checks in a disposable environment using synthetic incidents only.
 
 Record commands, observed results and environment versions. These are proposed acceptance checks; high availability and disaster recovery remain unvalidated.
 
+## Incident triage workflow
+
+Assign an owner, confirm severity against the observed service impact, and capture relevant timestamps and sanitized log excerpts. Treat rule-based diagnostic suggestions as hypotheses to investigate rather than confirmed root causes. Record the resolution evidence and review SLA deadlines before closing the incident. Use synthetic incident records for demonstrations and avoid including customer information in screenshots or logs.
+
 ## Documentation
 
 - [Architecture](docs/architecture.md)
