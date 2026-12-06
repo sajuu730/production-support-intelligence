@@ -157,6 +157,10 @@ Record commands, observed results and environment versions. These are proposed a
 
 Assign an owner, confirm severity against the observed service impact, and capture relevant timestamps and sanitized log excerpts. Treat rule-based diagnostic suggestions as hypotheses to investigate rather than confirmed root causes. Record the resolution evidence and review SLA deadlines before closing the incident. Use synthetic incident records for demonstrations and avoid including customer information in screenshots or logs.
 
+## SLA monitoring acceptance checks
+
+Create synthetic incidents at each severity and compare the returned response and resolution deadlines with the SLA policy table. In an isolated test environment, verify that overdue incidents appear in the Prometheus metrics and that repeated scheduler cycles do not inflate the current breach counts. Record the observation time and application version; these are proposed checks, not measured results.
+
 ## Documentation
 
 - [Architecture](docs/architecture.md)
