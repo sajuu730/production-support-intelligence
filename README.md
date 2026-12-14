@@ -190,3 +190,5 @@ Released under the [MIT License](LICENSE).
 ## Incident triage verification
 
 When reviewing a demo incident, compare its severity, response deadline and resolution deadline before changing its status. Check the activity history after assignment or transition, and use the diagnostic result as a suggested investigation path rather than proof of root cause.
+
+**Verification checklist:** Test duplicate incident events, missing timestamps and tenant isolation; compare aggregate counts with the raw records.
